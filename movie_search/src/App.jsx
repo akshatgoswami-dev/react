@@ -51,7 +51,7 @@ function App() {
     <div className="App">
       <Header />
 
-      <Filter query={query} setQuery={setQuery} onSearch={handleSearch} />
+      <Filter query={query} setQuery={setQuery} movieSearch={handleSearch} />
 
       {movies.length > 0 && (
         <div className="block">
@@ -65,3 +65,4 @@ function App() {
 }
 
 export default App;
+

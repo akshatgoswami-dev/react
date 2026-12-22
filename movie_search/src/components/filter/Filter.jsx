@@ -1,9 +1,11 @@
 // import React from "react";
 
-const Filter = ({ query, setQuery, onSearch }) => {
+ 
+
+const Filter = ({ query, setQuery, movieSearch }) => {
   function handleSubmit(e) {
     e.preventDefault();
-    onSearch();
+    movieSearch();
   }
   return (
     <div className="filterBar">
@@ -27,7 +29,9 @@ const Filter = ({ query, setQuery, onSearch }) => {
       </form>
 
       <div className="categories">
-        <button className="buttons" defaultChecked="true">all</button>
+        <button className="buttons" defaultChecked="true">
+          all
+        </button>
         <button className="buttons"> Movies</button>
         <button className="buttons">TV Series</button>
         <button className="buttons">Release year</button>

@@ -105,7 +105,7 @@ body {
 }
 
 .buttons {
-  background-color: #214d2e;
+  background-color: #1585a4;
   padding: 15px 30px;
   border-radius: 20px;
   color: rgb(244, 244, 244);
@@ -280,12 +280,12 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin: 2rem 0;
+  margin: 4rem 0;
 }
 
 
 .empty-state p {
-  font-size: 1.2rem;
+  font-size: 1.6rem;
   padding: 12px 22px;
   text-align: center;
 }

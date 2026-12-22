@@ -7,7 +7,7 @@ const Header = () => {
         <h1>
           Cine<span id="search">Search</span>
         </h1>
-        <p className="subtext">search all you want</p>
+        <p className="subtext">Search All You Want </p>
       </header>
     </div>
   );

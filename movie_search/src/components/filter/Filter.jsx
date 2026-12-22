@@ -27,7 +27,7 @@ const Filter = ({ query, setQuery, onSearch }) => {
       </form>
 
       <div className="categories">
-        <button className="buttons">all</button>
+        <button className="buttons" defaultChecked="true">all</button>
         <button className="buttons"> Movies</button>
         <button className="buttons">TV Series</button>
         <button className="buttons">Release year</button>

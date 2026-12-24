@@ -1,56 +1,36 @@
 // import React from 'react'
 // import Hero1 from "./Hero1";
-import img1 from "../images/img1.avif";
-import img2 from "../images/img2.avif";
-import img3 from "../images/img-3.avif";
-import Card from "../card";
+import img1 from "../../assets/images/img1.avif";
+import img2 from "../../assets/images/img2.avif";
+import img3 from "../../assets/images/img-3.avif";
+import Card from "../Card";
 
 const Hero2 = () => {
   return (
-    <div className="flex gap-10 justify-center w-[90%]">
+    <div className="flex p-4 gap-5 justify-around w-[90%]">
       <Card
         img={img1}
         alt="a small deck with mountains visible far ahead"
         content="prime customers, that have access to bank credit and are satisfied with the current product."
+        number="1"
+        btn="hello"
+        btnText="satisfied"
+        className="bg-green-400"
       />
-      <Card img={img3} />
-      <Card img={img2} />
-      {/* <div className="relative">
-        <img
-          src={img1}
-          className="block w-100 h-180 object-cover rounded-4xl"
-          alt="a small deck with mountains visible far ahead"
-        />
-        <span className="absolute top-4 left-4 flex size-10 items-center justify-center rounded-full bg-white font-semibold text-black">
-          1
-        </span>
-        <div className="absolute bottom-50 left-6 right-6 flex flex-col gap-5r">
-          <p className="font-semibold text-white ">
-            prime customers, that have access to bank credit and are satisfied
-            with the current product.
-          </p>
-        </div>
-      </div>
-      <div className="relative">
-        <img
-          className="block w-100 h-180 object-cover rounded-4xl"
-          src={img3}
-          alt="3 people decorating a wall for christmas"
-        />
-        <span className="absolute top-4 left-4 flex size-10 items-center justify-center rounded-full bg-white font-semibold text-black">
-          2
-        </span>
-      </div>
-      <div className="relative">
-        <img
-          className="block w-100 h-180 object-cover rounded-4xl"
-          src={img2}
-          alt="a girl standing in snow posing for a photo"
-        />
-        <span className="absolute top-4 left-4 flex size-10 items-center justify-center rounded-full bg-white font-semibold text-black">
-          3
-        </span>
-      </div> */}
+      <Card
+        img={img3}
+        number="2"
+        content="prime customers, that have access to bank credit and are not satisfied with the current product."
+        btnText="undeserved"
+        btnColor="blue-700"
+      />
+      <Card
+        img={img2}
+        number="3"
+        content="Customers from near-prime and sub-prime segments with no access to bank credit"
+        btnText="underbanked"
+        btnColor="green-100"
+      />
     </div>
   );
 };
